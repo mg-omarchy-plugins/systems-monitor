@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "mg.systems-monitor",
+  "name": "Systems monitor",
+  "version": "0.1.0",
+  "author": "mg",
+  "description": "Sets a screen aside for full-screen pages that other plugins bring, one at a time",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
