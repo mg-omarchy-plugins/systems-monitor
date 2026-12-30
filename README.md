@@ -1,5 +1,7 @@
 # Systems monitor
 
+[![Version](https://img.shields.io/github/v/release/mg-omarchy-plugins/systems-monitor?label=version)](https://github.com/mg-omarchy-plugins/systems-monitor/releases)
+
 An [Omarchy](https://omarchy.org) shell plugin that sets one screen aside for full-screen pages, such as a small extra monitor. It shows one page at a time and has none of its own: other plugins bring them.
 
 - [System gauges](https://github.com/mg-omarchy-plugins/system-gauges): load, temperatures, fans and speeds of the computer.
@@ -50,6 +52,10 @@ Any plugin can. Give it the kind `page` and an entry point for it, beside whatev
 node --test tests/
 omarchy plugin validate .
 ```
+
+## Versions
+
+The [releases page](https://github.com/mg-omarchy-plugins/systems-monitor/releases) says what changed in each version. The middle number goes up for new features, the last one for fixes. `omarchy plugin update mg.systems-monitor` brings the newest.
 
 ## License
 
